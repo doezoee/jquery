@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="nl">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Huiswerkopdracht les 25</title>
+        <script src="https://code.jquery.com/jquery-3.1.0.min.js"></script>
+        <script type="text/javascript">
+         $(document).ready(function() {
+         $("#knop").click(function() {
+        var naam = $("#naam").val();
+        var eten = $("#eten").val();
+        var land = $("#vakantie").val();
+        window.alert(
+         naam + " eet het liefst " + eten +
+        " in " + land 
+        );
+        });
+        });  
+        </script>        
+        <link rel="stylesheet" type="text/css" href="css/stylesheet25.css">
+    </head>
+
+    <body>
+        <h1>Vertel meer over jezelf!</h1>
+        <div id="favorieten">
+        <form>
+      <h2>Wat is jouw...</h2>
+      <br>
+      <div class="vraag">
+      <label for="naam" class="form-label">naam</label>
+      <input type="text" class="form-control" id="naam" name="naam" placeholder="Jan Jansen">
+      </div>
+      <div class="vraag">
+      <label for="eten" class="form-label">favoriete eten</label>
+      <input type="text" class="form-control" id="eten" name="eten" placeholder="Pannekoeken">
+      </div>
+      <div class="vraag">
+      <label for="vakantie" class="form-label">favoriete vakantieland</label>
+      <input type="text" class="form-control" id="vakantie" name="vakantie" placeholder="Spanje">
+      </div>
+      <button id="knop" type="button" class="verzend" name="Verzendknop">Verzend</button>
+        </form>
+        </div>
+
+    </body>
+</html>
